@@ -27,7 +27,27 @@
   .actions { display: flex; gap: 8px; margin-top: 12px; }
   button { font: inherit; padding: 10px 20px; border-radius: 8px; border: 1px solid var(--line); background: var(--card); color: var(--ink); cursor: pointer; }
   button.main { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); font-weight: bold; }
+  .info { margin-top: 40px; padding-top: 8px; border-top: 1px solid var(--line); }
+  .info h2 { font-size: 1.25rem; margin: 28px 0 8px; }
+  .info p, .info li { max-width: 62ch; }
+  .info ul { padding-inline-start: 20px; }
+  details { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 10px 14px; margin: 8px 0; }
+  summary { cursor: pointer; font-weight: bold; }
+  details p { margin: 8px 0 2px; color: var(--muted); }
+  footer { margin-top: 40px; color: var(--muted); font-size: .9rem; }
 </style>
+<meta property="og:title" content="منسّق النصوص العربية - إزالة التشكيل والتطويل وتحويل الأرقام">
+<meta property="og:description" content="أداة مجانية أونلاين لإزالة التشكيل والتطويل من النص العربي، وتنظيف المسافات الزايدة، وتحويل الأرقام بين العربية والإنجليزية.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ar_AR">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"كيف أزيل التشكيل من نص عربي؟","acceptedAnswer":{"@type":"Answer","text":"الصق النص في خانة النص الأصلي، وفعّل خيار إزالة التشكيل، وستظهر النتيجة فورًا في الخانة الثانية لتنسخها."}},
+{"@type":"Question","name":"ما هو التطويل في الكتابة العربية؟","acceptedAnswer":{"@type":"Answer","text":"التطويل أو الكشيدة هو الخط الممدود (ـ) الذي يُضاف بين حروف الكلمة لتمديدها شكليًا دون تغيير معناها، مثل كلمة مـــرحبا."}},
+{"@type":"Question","name":"هل النص الذي ألصقه يُرفع إلى أي سيرفر؟","acceptedAnswer":{"@type":"Answer","text":"لا، المعالجة تتم بالكامل داخل متصفحك، ولا يُرسل نصك إلى أي مكان."}},
+{"@type":"Question","name":"هل الأداة مجانية؟","acceptedAnswer":{"@type":"Answer","text":"نعم، الأداة مجانية بالكامل ولا تحتاج إلى تسجيل أو تحميل."}}
+]}
+</script>
 </head>
 <body>
 <main>
@@ -57,6 +77,40 @@
     <button id="clear">مسح</button>
   </div>
   <p id="status" class="sub" role="status" aria-live="polite"></p>
+
+  <section class="info">
+    <h2>إيه اللي بتعمله الأداة؟</h2>
+    <p>منسّق النصوص العربية أداة مجانية تنضّف النص العربي في ثواني، من غير تسجيل ومن غير تحميل أي برنامج. تلصق النص، تختار اللي محتاجه، وتنسخ النتيجة.</p>
+    <ul>
+      <li><strong>إزالة التشكيل:</strong> تشيل الفتحة والضمة والكسرة والسكون والشدة وباقي الحركات من النص.</li>
+      <li><strong>إزالة التطويل:</strong> تشيل الخط الممدود (الكشيدة) اللي بيتحط بين الحروف، زي «مـــرحبا» فتبقى «مرحبا».</li>
+      <li><strong>تصليح المسافات:</strong> تحذف المسافات الزايدة بين الكلمات، وتقلّل الأسطر الفاضية المتكررة.</li>
+      <li><strong>تحويل الأرقام:</strong> تحوّل الأرقام من الإنجليزية (123) إلى العربية (١٢٣) أو العكس.</li>
+    </ul>
+
+    <h2>إمتى تحتاجها؟</h2>
+    <p>لما تنسخ نص من PDF أو موقع أو كتاب إلكتروني ويطلع فيه تشكيل أو تطويل مش عايزه، أو لما تجهّز نص للبحث أو للمقارنة أو للنشر، أو لما تحتاج توحّد شكل الأرقام في مستند كامل.</p>
+
+    <h2>أسئلة شائعة</h2>
+    <details>
+      <summary>إزاي أشيل التشكيل من نص عربي؟</summary>
+      <p>الصق النص في خانة «النص الأصلي»، وسيب خيار «إزالة التشكيل» مفعّل، والنتيجة هتظهر فورًا في خانة «النتيجة». بعدها دوس «نسخ النتيجة».</p>
+    </details>
+    <details>
+      <summary>يعني إيه تطويل (كشيدة)؟</summary>
+      <p>هو الخط الممدود (ـ) اللي بيتحط بين حروف الكلمة عشان يطوّلها شكليًا من غير ما يغيّر معناها. أحيانًا بيعمل مشاكل في البحث والنسخ، فالأفضل تشيله.</p>
+    </details>
+    <details>
+      <summary>هل النص بتاعي بيتبعت لأي سيرفر؟</summary>
+      <p>لأ. كل المعالجة بتتم جوه المتصفح عندك، والنص مبيخرجش من جهازك.</p>
+    </details>
+    <details>
+      <summary>الأداة مجانية؟</summary>
+      <p>أيوه، مجانية بالكامل ومن غير تسجيل.</p>
+    </details>
+  </section>
+
+  <footer>منسّق النصوص العربية &mdash; أداة مجانية تعمل بالكامل داخل متصفحك.</footer>
 </main>
 
 <script>
