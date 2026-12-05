@@ -69,7 +69,6 @@ function format(text) {
   if ($('spaces').checked) {
     text = text.split('\n').map((l) => l.replace(/[ \t]+/g, ' ').trim()).join('\n');
     text = text.replace(/\n{3,}/g, '\n\n').trim();
-  }
   const d = $('digits').value;
   if (d === 'en') text = text.replace(/[\u0660-\u0669\u06F0-\u06F9]/g, (c) => {
     const code = c.charCodeAt(0);
